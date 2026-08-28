@@ -1,0 +1,38 @@
+2026-08-28 20:31:00 - INFO - start bot
+2026-08-28 20:31:00 - INFO - start time: 2026-08-28 20:31:00
+2026-08-28 20:31:10 - ERROR - error: cannot access local variable 'user_massage' where it is not associated with a value
+2026-08-28 20:31:10 - INFO - bot finish work
+2026-08-28 20:39:49 - INFO - start bot
+2026-08-28 20:39:49 - INFO - start time: 2026-08-28 20:39:49
+2026-08-28 20:40:02 - INFO - user 829575575: привет
+2026-08-28 20:40:19 - INFO - user 829575575: прив
+2026-08-28 20:40:19 - INFO - user 829575575 command: /start
+2026-08-28 20:40:20 - ERROR - error: [3] Unknown method passed
+2026-08-28 20:40:20 - INFO - bot finish work
+2026-08-28 20:42:51 - INFO - start bot
+2026-08-28 20:42:51 - INFO - start time: 2026-08-28 20:42:51
+2026-08-28 20:43:01 - INFO - user 829575575: прив
+2026-08-28 20:43:01 - INFO - user 829575575 command: /start
+2026-08-28 20:43:01 - ERROR - error: [3] Unknown method passed
+2026-08-28 20:43:01 - INFO - bot finish work
+2026-08-28 20:43:52 - INFO - start bot
+2026-08-28 20:43:52 - INFO - start time: 2026-08-28 20:43:52
+2026-08-28 20:44:02 - INFO - user 829575575: прив
+2026-08-28 20:44:02 - INFO - user 829575575 command: /start
+2026-08-28 20:44:11 - INFO - user 829575575: о боте
+2026-08-28 20:44:11 - INFO - user 829575575 command: /help
+2026-08-28 20:44:11 - ERROR - error: [3] Unknown method passed
+2026-08-28 20:44:11 - INFO - bot finish work
+2026-08-28 20:44:40 - INFO - start bot
+2026-08-28 20:44:40 - INFO - start time: 2026-08-28 20:44:40
+2026-08-28 20:44:47 - INFO - user 829575575: о боте
+2026-08-28 20:44:47 - INFO - user 829575575 command: /help
+2026-08-28 20:44:48 - ERROR - error: [100] One of the parameters specified was missing or invalid: message is empty or invalid
+2026-08-28 20:44:48 - INFO - bot finish work
+2026-08-28 20:46:41 - INFO - start bot
+2026-08-28 20:46:41 - INFO - start time: 2026-08-28 20:46:41
+2026-08-28 20:46:46 - INFO - user 829575575: о боте
+2026-08-28 20:46:46 - INFO - user 829575575 command: /help
+2026-08-28 20:47:06 - INFO - user 829575575: Закрыть меню
+2026-08-28 20:47:12 - INFO - user finish bot work
+2026-08-28 20:47:12 - INFO - bot finish work
