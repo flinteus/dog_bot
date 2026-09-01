@@ -9,6 +9,7 @@ def create_reply_keyboard():
     keyboard.add_line()
 
     keyboard.add_button("О боте", color=VkKeyboardColor.PRIMARY)
+    keyboard.add_button("История", color=VkKeyboardColor.PRIMARY)
 
     return keyboard.get_keyboard()
 

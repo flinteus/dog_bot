@@ -287,3 +287,16 @@
 2026-08-30 20:52:15 - INFO - User 829575575 searched for 'мопс', found: pug
 2026-08-30 20:52:22 - INFO - user finish bot work
 2026-08-30 20:52:22 - INFO - bot finish work
+2026-09-01 16:40:35 - INFO - start bot
+2026-09-01 16:40:35 - INFO - start time: 2026-09-01 16:40:35
+2026-09-01 16:41:08 - INFO - user 829575575: привет
+2026-09-01 16:41:08 - INFO - user 829575575 command: /start
+2026-09-01 16:41:24 - INFO - user 829575575: хаски
+2026-09-01 16:41:24 - INFO - user 829575575 command: /search_for_user_query
+2026-09-01 16:41:24 - INFO - User 829575575 searched for 'хаски', found: husky
+2026-09-01 16:41:32 - INFO - user 829575575: О боте
+2026-09-01 16:41:32 - INFO - user 829575575 command: /help
+2026-09-01 16:41:34 - INFO - user 829575575: История
+2026-09-01 16:41:34 - INFO - user 829575575 command: /history
+2026-09-01 16:41:34 - ERROR - error: cannot access local variable 'history' where it is not associated with a value
+2026-09-01 16:41:34 - INFO - bot finish work
