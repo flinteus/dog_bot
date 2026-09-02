@@ -1,9 +1,8 @@
 import logging
-from database.db import get_history
+from database.db import db
 
 logger = logging.getLogger(__name__)
 
-
-def history(user_id: int):
+def get_history_hand(user_id: int, limit: int = 5):
     logger.info(f"User {user_id} requested history")
-    get_history(user_id=user_id)
+    return db.get_history(user_id=user_id, limit=limit)
